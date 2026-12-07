@@ -59,10 +59,10 @@
 
     <!-- Build dependencies (common) -->
     <assembly-plugin.version>3.8.0</assembly-plugin.version>
-    <jacoco-maven-plugin.version>0.8.15</jacoco-maven-plugin.version>
+    <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
     <maven-bundle-plugin.version>6.2.0</maven-bundle-plugin.version>
     <maven-jar-plugin.version>3.5.1</maven-jar-plugin.version>
-    <maven-surefire-plugin.version>3.6.0</maven-surefire-plugin.version>
+    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
 
     <!-- Build dependencies (qa) -->
     <japicmp-maven-plugin.version>0.26.2</japicmp-maven-plugin.version>
@@ -72,18 +72,18 @@
     <launch4j-maven-plugin.version>2.6.0</launch4j-maven-plugin.version>
 
     <!-- Build dependencies (mac) -->
-    <macosappbundler-maven-plugin.version>1.21.2</macosappbundler-maven-plugin.version>
+    <macosappbundler-maven-plugin.version>1.21.3</macosappbundler-maven-plugin.version>
 
     <!-- Application dependencies -->
     <dom4j.version>2.2.0</dom4j.version>
-    <flatlaf.version>3.7.2</flatlaf.version>
-    <icu4j.version>78.3</icu4j.version>
-    <itext.version>9.8.0</itext.version>
-    <jackson.version>2.22.3</jackson.version>
-    <logback.version>1.6.5</logback.version>
+    <flatlaf.version>3.8</flatlaf.version>
+    <icu4j.version>79.1</icu4j.version>
+    <itext.version>9.8.1</itext.version>
+    <jackson.version>2.23.0</jackson.version>
+    <logback.version>1.6.8</logback.version>
 
     <!-- Test dependencies -->
-    <junit-jupiter-api.version>5.14.4</junit-jupiter-api.version>
+    <junit-jupiter-api.version>5.14.5</junit-jupiter-api.version>
   </properties>
 
   <dependencies>
